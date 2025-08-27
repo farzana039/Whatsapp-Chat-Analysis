@@ -1,9 +1,6 @@
 # Whatsapp-Chat-Analysis
 
-Developed an intuitive Streamlit application allowing users to upload and analyze WhatsApp chat .txt exports through an interactive UI 
-GitHub
-+1
-. Key features and components include:
+Developed an intuitive Streamlit application allowing users to upload and analyze WhatsApp chat .txt exports through an interactive UI .Key features and components include:
 
 Preprocessing pipeline (preprocessor.py): Cleans and parses exported chat files—normalizing timestamps and structuring messages into analyzable formats.
 
